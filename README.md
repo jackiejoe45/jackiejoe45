@@ -93,13 +93,14 @@
 
 ## 📈 GitHub Statistics
 <div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=jackiejoe45&theme=tokyonight" alt="jackiejoe45 streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=jackiejoe45&theme=shadow-green&hide_border=true&border_radius=5&short_numbers=true&mode=weekly" alt="jackiejoe45 streak" />
 </div>
 
+<!--
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jackiejoe45&layout=compact&theme=radical" alt="Top Languages" />
 </div>
-
+-->
 
 <!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
