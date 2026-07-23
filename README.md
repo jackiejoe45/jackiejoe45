@@ -12,12 +12,7 @@
   
 </div>
 
-## 🚀 About Me
-
-- Computer Engineer (Ashesi University) 
-- Software Engineer (ALX) 
-
-## 🛠️ Skills
+## Skills
 
 <details open>
 <summary><b>Programming & Development</b></summary>
